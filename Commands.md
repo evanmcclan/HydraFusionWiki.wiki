@@ -15,12 +15,18 @@ Desc
 ### Logs
 Desc
 
+### Help
+Desc
+
 ## User Data Commands
 
 ### Avatar
 Desc
 
 ### Archive
+Desc
+
+### Usernames
 Desc
 
 ### Lookup
