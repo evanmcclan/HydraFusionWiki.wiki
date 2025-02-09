@@ -26,6 +26,9 @@ Desc
 ### Lookup
 Desc
 
+### Dump
+Desc
+
 ## Fusion Case Commands
 
 ### Case
@@ -49,13 +52,45 @@ Desc
 ### Privacy
 Desc
 
+## Fusion Case Evidence Locker Commands
+
+### Note
+
+#### Add Case
+Desc
+
+#### Add User
+Desc
+
+#### Remove Case
+Desc
+
+#### Remove User
+Desc
+
+
 ## Alt Account Leads Commands
 
 ### Leads
 #### Subject
 Desc
+
 #### Case
 Desc
+
 #### Generate
 Desc
 
+### Drop
+Desc
+
+## Utility Commands
+
+### ComparePFP
+Desc
+
+### CompareText
+Desc
+
+### CompareArtifact
+Desc
