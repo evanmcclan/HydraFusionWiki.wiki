@@ -49,5 +49,13 @@ Desc
 ### Privacy
 Desc
 
-.
+## Alt Account Leads Commands
+
+### Leads
+#### Subject
+Desc
+#### Case
+Desc
+#### Generate
+Desc
 
