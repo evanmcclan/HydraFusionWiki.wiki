@@ -17,13 +17,13 @@ Desc
 
 ## User Data Commands
 
-## Avatar
+### Avatar
 Desc
 
-## Archive
+### Archive
 Desc
 
-## Lookup
+### Lookup
 Desc
 
 ## Fusion Case Commands
