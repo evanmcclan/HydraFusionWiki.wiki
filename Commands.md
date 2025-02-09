@@ -4,10 +4,14 @@ Desc
 ## General Information Commands
 
 ### About
-Desc
+Usage: `/About`
+**Description**
+Used to obtain the HydraFusion Bot's Statistics and runtime data. This command provides an overview of the bot's current operational processes at a holistic level.
 
 ### Version
-Desc
+Usage: `/Version`
+**Description**
+Used to check your local HydraFusion instance's version against the official HydraFusion Releases. If your bot is not up-to-date it will notify you that a new version has been released and provide you the download link. Requires `VERSION_CONTROL` to be set to `TRUE` in the configuration.
 
 ### Ping
 Desc
