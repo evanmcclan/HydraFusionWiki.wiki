@@ -1,7 +1,53 @@
 # Commands  for Hydrafusion
 Desc
 
-## About
+## General Information Commands
+
+### About
 Desc
 
+### Version
+Desc
+
+### Ping
+Desc
+
+### Logs
+Desc
+
+## User Data Commands
+
 ## Avatar
+Desc
+
+## Archive
+Desc
+
+## Lookup
+Desc
+
+## Fusion Case Commands
+
+### Case
+Desc
+
+### Delete
+Desc
+
+### Link
+Desc
+
+### Unlink
+Desc
+
+### History
+Desc
+
+### Locker
+Desc
+
+### Privacy
+Desc
+
+.
+
